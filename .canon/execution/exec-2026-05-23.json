@@ -1,0 +1,130 @@
+[
+  {
+    "timestamp": "2026-05-23T01:03:18.863Z",
+    "message": "=== CRON JOB START: NBA Playoff Referee Edge Scan ==="
+  },
+  {
+    "timestamp": "2026-05-23T01:03:18.864Z",
+    "message": "Fetching live referee assignments from NBA Official..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:20.044Z",
+    "message": "Scraped 4 assignments successfully from NBA Official."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:20.045Z",
+    "message": "Scanning active Polymarket NBA prediction markets..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:20.888Z",
+    "message": "Analysis completed. Generated 0 high-edge trade signals."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:20.889Z",
+    "message": "=== CRON JOB END: Scan Finished ==="
+  },
+  {
+    "timestamp": "2026-05-23T01:03:39.123Z",
+    "message": "=== CRON JOB START: NBA Playoff Referee Edge Scan ==="
+  },
+  {
+    "timestamp": "2026-05-23T01:03:39.124Z",
+    "message": "Fetching live referee assignments from NBA Official..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.176Z",
+    "message": "Scraped 4 assignments successfully from NBA Official."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.176Z",
+    "message": "Scanning active Polymarket NBA prediction markets..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.958Z",
+    "message": "Matchup BOS @ MIA Crew: Tony Brothers, Scott Foster, Ed Malloy. Crew Avg Point Adj: 3.6, Home Win: 59.2%"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.959Z",
+    "message": "Matchup GSW @ LAL Crew: John Goble, Zach Zarba, David Guthrie. Crew Avg Point Adj: -0.9, Home Win: 53.8%"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.960Z",
+    "message": "Analysis completed. Generated 0 high-edge trade signals."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:40.961Z",
+    "message": "=== CRON JOB END: Scan Finished ==="
+  },
+  {
+    "timestamp": "2026-05-23T01:03:50.391Z",
+    "message": "=== CRON JOB START: NBA Playoff Referee Edge Scan ==="
+  },
+  {
+    "timestamp": "2026-05-23T01:03:50.392Z",
+    "message": "Fetching live referee assignments from NBA Official..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:51.227Z",
+    "message": "Scraped 4 assignments successfully from NBA Official."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:51.228Z",
+    "message": "Scanning active Polymarket NBA prediction markets..."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.027Z",
+    "message": "Matchup BOS @ MIA Crew: Tony Brothers, Scott Foster, Ed Malloy. Crew Avg Point Adj: 3.6, Home Win: 59.2%"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.029Z",
+    "message": "[SIGNAL DETECTED] Matchup: BOS @ MIA -> Action: BUY_OVER (Edge: 11.9%, Confidence: 100%)"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.030Z",
+    "message": "[SIGNAL DETECTED] Matchup: BOS @ MIA -> Action: BUY_HOME (Edge: 9.2%, Confidence: 100%)"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.031Z",
+    "message": "Matchup GSW @ LAL Crew: John Goble, Zach Zarba, David Guthrie. Crew Avg Point Adj: -0.9, Home Win: 53.8%"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.032Z",
+    "message": "Analysis completed. Generated 2 high-edge trade signals."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.032Z",
+    "message": "Executing signal sig-1779498232029-0: BUY_OVER for Will total points in BOS @ MIA (May 22) be Over 214.5?"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.033Z",
+    "message": "[PAPER TRADING] Simulating BUY order: 23 shares of \"BUY_OVER\" at $0.50"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.034Z",
+    "message": "[SUCCESS] Paper order paper-ord-1779498232034 filled successfully."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.034Z",
+    "message": "Executed trade outcome: Order paper-ord-1779498232034 status: filled"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.034Z",
+    "message": "Executing signal sig-1779498232030-1: BUY_HOME for Will Miami Heat win the game vs Boston Celtics (May 22)?"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.035Z",
+    "message": "[PAPER TRADING] Simulating BUY order: 18 shares of \"BUY_HOME\" at $0.50"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.035Z",
+    "message": "[SUCCESS] Paper order paper-ord-1779498232035 filled successfully."
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.035Z",
+    "message": "Executed trade outcome: Order paper-ord-1779498232035 status: filled"
+  },
+  {
+    "timestamp": "2026-05-23T01:03:52.035Z",
+    "message": "=== CRON JOB END: Scan Finished ==="
+  }
+]

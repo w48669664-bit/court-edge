@@ -1,0 +1,32 @@
+[2026-05-23T01:03:18.863Z] === CRON JOB START: NBA Playoff Referee Edge Scan ===
+[2026-05-23T01:03:18.864Z] Fetching live referee assignments from NBA Official...
+[2026-05-23T01:03:20.044Z] Scraped 4 assignments successfully from NBA Official.
+[2026-05-23T01:03:20.045Z] Scanning active Polymarket NBA prediction markets...
+[2026-05-23T01:03:20.888Z] Analysis completed. Generated 0 high-edge trade signals.
+[2026-05-23T01:03:20.889Z] === CRON JOB END: Scan Finished ===
+[2026-05-23T01:03:39.123Z] === CRON JOB START: NBA Playoff Referee Edge Scan ===
+[2026-05-23T01:03:39.124Z] Fetching live referee assignments from NBA Official...
+[2026-05-23T01:03:40.176Z] Scraped 4 assignments successfully from NBA Official.
+[2026-05-23T01:03:40.176Z] Scanning active Polymarket NBA prediction markets...
+[2026-05-23T01:03:40.958Z] Matchup BOS @ MIA Crew: Tony Brothers, Scott Foster, Ed Malloy. Crew Avg Point Adj: 3.6, Home Win: 59.2%
+[2026-05-23T01:03:40.959Z] Matchup GSW @ LAL Crew: John Goble, Zach Zarba, David Guthrie. Crew Avg Point Adj: -0.9, Home Win: 53.8%
+[2026-05-23T01:03:40.960Z] Analysis completed. Generated 0 high-edge trade signals.
+[2026-05-23T01:03:40.961Z] === CRON JOB END: Scan Finished ===
+[2026-05-23T01:03:50.391Z] === CRON JOB START: NBA Playoff Referee Edge Scan ===
+[2026-05-23T01:03:50.392Z] Fetching live referee assignments from NBA Official...
+[2026-05-23T01:03:51.227Z] Scraped 4 assignments successfully from NBA Official.
+[2026-05-23T01:03:51.228Z] Scanning active Polymarket NBA prediction markets...
+[2026-05-23T01:03:52.027Z] Matchup BOS @ MIA Crew: Tony Brothers, Scott Foster, Ed Malloy. Crew Avg Point Adj: 3.6, Home Win: 59.2%
+[2026-05-23T01:03:52.029Z] [SIGNAL DETECTED] Matchup: BOS @ MIA -> Action: BUY_OVER (Edge: 11.9%, Confidence: 100%)
+[2026-05-23T01:03:52.030Z] [SIGNAL DETECTED] Matchup: BOS @ MIA -> Action: BUY_HOME (Edge: 9.2%, Confidence: 100%)
+[2026-05-23T01:03:52.031Z] Matchup GSW @ LAL Crew: John Goble, Zach Zarba, David Guthrie. Crew Avg Point Adj: -0.9, Home Win: 53.8%
+[2026-05-23T01:03:52.032Z] Analysis completed. Generated 2 high-edge trade signals.
+[2026-05-23T01:03:52.032Z] Executing signal sig-1779498232029-0: BUY_OVER for Will total points in BOS @ MIA (May 22) be Over 214.5?
+[2026-05-23T01:03:52.033Z] [PAPER TRADING] Simulating BUY order: 23 shares of "BUY_OVER" at $0.50
+[2026-05-23T01:03:52.034Z] [SUCCESS] Paper order paper-ord-1779498232034 filled successfully.
+[2026-05-23T01:03:52.034Z] Executed trade outcome: Order paper-ord-1779498232034 status: filled
+[2026-05-23T01:03:52.034Z] Executing signal sig-1779498232030-1: BUY_HOME for Will Miami Heat win the game vs Boston Celtics (May 22)?
+[2026-05-23T01:03:52.035Z] [PAPER TRADING] Simulating BUY order: 18 shares of "BUY_HOME" at $0.50
+[2026-05-23T01:03:52.035Z] [SUCCESS] Paper order paper-ord-1779498232035 filled successfully.
+[2026-05-23T01:03:52.035Z] Executed trade outcome: Order paper-ord-1779498232035 status: filled
+[2026-05-23T01:03:52.035Z] === CRON JOB END: Scan Finished ===
